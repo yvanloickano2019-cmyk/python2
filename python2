@@ -1,0 +1,7 @@
+age = int(input("Entre ton âge : "))
+
+if age >= 18:
+    print("Tu es majeur.")
+else:
+    print("Tu n'es pas majeur.")
+
